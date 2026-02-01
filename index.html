@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Track-Your-Tasks</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <main>
+        <nav>
+            <div class="title">
+                <h3>Taskflow</h3>
+            </div>
+            <button class="addTasks">Add New Task</button>
+        </nav>
+        <section>
+            <div id="todo" class="tasks">
+                <div class="heading">
+                    <div class="left">To Do</div>
+                    <div class="right">0</div>
+                </div>
+            </div>
+            <div id="pending" class="tasks">
+                <div class="heading">
+                    <div class="left">Pending...</div>
+                    <div class="right">0</div>
+                </div>
+            </div>
+            <div id="finished" class="tasks">
+                <div class="heading">
+                    <div class="left">Finished</div>
+                    <div class="right">0</div>
+                </div>
+            </div>
+        </section>
+    </main>
+    <div class="add">
+        <div class="bg"></div>
+    <div class="content">
+        <h3>Click Anywhere To Exit</h3>
+        <input type="text" placeholder="Task-Title">
+        <textarea placeholder="Task-Description"></textarea>
+        <button class="append">Add Task</button>
+    </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+
+</html>
